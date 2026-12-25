@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Donor dashboard | MeadCycle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="dash">
+    <aside><a class="brand" href="/"><img src="/img/logo.svg" alt="">MeadCycle</a><a class="on"
+            href="/donor.html">Dashboard</a><a href="#" class="open-form">Donate food</a><a href="#list">Donations</a><a
+            href="/food-safety.html">Food safety</a><a href="/index.html">Website</a>
+        <div id="nav"></div>
+    </aside>
+    <main>
+        <p id="msg" role="status"></p>
+        <h1>Donor dashboard</h1>
+        <p>From your kitchen to someone’s plate</p>
+        <section class="welcome">
+            <h2>Share a meal, share hope</h2>
+            <p>Turn your surplus food into meals for families.</p><button class="btn open-form">Donate food</button>
+        </section>
+        <h2>From request to delivery</h2>
+        <div id="tiles"></div>
+        <h2>My donations</h2>
+        <div id="list" class="grid"></div>
+    </main>
+    <dialog id="modal">
+        <form id="create">
+            <h2>Donate food</h2><label>Food name<input name="food" required></label>
+            <div class="two"><label>Servings<input name="quantity" type="number" min="1" required></label><label>Contact
+                    number<input name="contact" placeholder="03001234567" required></label></div><label>Pickup
+                location<input name="location" required></label>
+            <div class="two"><label>Cooked at<input name="prepared" type="datetime-local" required></label><label>Pickup
+                    deadline<input name="deadline" type="datetime-local" required></label></div><label
+                class="check"><input type="checkbox" name="safe" required> The food is fresh, covered and safe</label>
+            <p id="err"></p><button class="btn">Submit donation</button><button type="button" class="btn plain"
+                id="close">Cancel</button>
+        </form>
+    </dialog>
+    <script src="/js/common.js"></script>
+    <script src="/js/donor.js"></script>
+    <script src="/js/dash.js"></script>
+</body>
+
+</html>
